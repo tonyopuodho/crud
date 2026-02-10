@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+.container{
+    margin-top: 10%;
+    width: 40%;
+}
+.container input{
+    padding: 10px;
+}
+.container button{
+    padding: 10px 20px;
+    cursor: pointer;
+}
+#add{
+    margin-bottom: 12px;
+}
+.add{
+    display: none;
+}
+.add.active{
+    display: block;
+}
+.edit{
+    display: none;
+}
+.edit.active{
+    display: block;
+}
+table{
+    width: 100%;
+    margin-top: 12px;
+}
+table thead{
+    text-align: center;
+}
+table tbody{
+    text-align: center;
+}
